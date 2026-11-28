@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:anvil" },
+    { "tag": "c:storage_blocks/iron" }
+  ],
+  "result": { "id": "forja:anvil", "count": 1 }
+}

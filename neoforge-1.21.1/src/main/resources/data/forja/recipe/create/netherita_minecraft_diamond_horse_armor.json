@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "create"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "netherite_horse_armor"
+        }
+      ]
+    }
+  ],
+  "type": "create:compacting",
+  "heat_requirement": "superheated",
+  "ingredients": [
+    {
+      "item": "minecraft:diamond_horse_armor"
+    },
+    {
+      "tag": "c:ingots/netherite"
+    }
+  ],
+  "results": [
+    {
+      "id": "netherite_horse_armor:netherite_horse_armor"
+    }
+  ]
+}

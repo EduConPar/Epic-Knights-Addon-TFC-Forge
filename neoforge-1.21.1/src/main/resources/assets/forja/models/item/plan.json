@@ -1,0 +1,164 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "forja:item/plan"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "forja:plano": 1
+      },
+      "model": "forja:item/plan_stylet"
+    },
+    {
+      "predicate": {
+        "forja:plano": 2
+      },
+      "model": "forja:item/plan_shortsword"
+    },
+    {
+      "predicate": {
+        "forja:plano": 3
+      },
+      "model": "forja:item/plan_katzbalger"
+    },
+    {
+      "predicate": {
+        "forja:plano": 4
+      },
+      "model": "forja:item/plan_estoc"
+    },
+    {
+      "predicate": {
+        "forja:plano": 5
+      },
+      "model": "forja:item/plan_bastardsword"
+    },
+    {
+      "predicate": {
+        "forja:plano": 6
+      },
+      "model": "forja:item/plan_flamebladedsword"
+    },
+    {
+      "predicate": {
+        "forja:plano": 7
+      },
+      "model": "forja:item/plan_claymore"
+    },
+    {
+      "predicate": {
+        "forja:plano": 8
+      },
+      "model": "forja:item/plan_zweihander"
+    },
+    {
+      "predicate": {
+        "forja:plano": 9
+      },
+      "model": "forja:item/plan_heavymace"
+    },
+    {
+      "predicate": {
+        "forja:plano": 10
+      },
+      "model": "forja:item/plan_morgenstern"
+    },
+    {
+      "predicate": {
+        "forja:plano": 11
+      },
+      "model": "forja:item/plan_chainmorgenstern"
+    },
+    {
+      "predicate": {
+        "forja:plano": 12
+      },
+      "model": "forja:item/plan_heavywarhammer"
+    },
+    {
+      "predicate": {
+        "forja:plano": 13
+      },
+      "model": "forja:item/plan_lucernhammer"
+    },
+    {
+      "predicate": {
+        "forja:plano": 14
+      },
+      "model": "forja:item/plan_lochaberaxe"
+    },
+    {
+      "predicate": {
+        "forja:plano": 15
+      },
+      "model": "forja:item/plan_concavehalberd"
+    },
+    {
+      "predicate": {
+        "forja:plano": 16
+      },
+      "model": "forja:item/plan_pike"
+    },
+    {
+      "predicate": {
+        "forja:plano": 17
+      },
+      "model": "forja:item/plan_ahlspiess"
+    },
+    {
+      "predicate": {
+        "forja:plano": 18
+      },
+      "model": "forja:item/plan_ranseur"
+    },
+    {
+      "predicate": {
+        "forja:plano": 19
+      },
+      "model": "forja:item/plan_guisarme"
+    },
+    {
+      "predicate": {
+        "forja:plano": 20
+      },
+      "model": "forja:item/plan_chivalrylance"
+    },
+    {
+      "predicate": {
+        "forja:plano": 21
+      },
+      "model": "forja:item/plan_dagger"
+    },
+    {
+      "predicate": {
+        "forja:plano": 22
+      },
+      "model": "forja:item/plan_longsword"
+    },
+    {
+      "predicate": {
+        "forja:plano": 23
+      },
+      "model": "forja:item/plan_tachi"
+    },
+    {
+      "predicate": {
+        "forja:plano": 24
+      },
+      "model": "forja:item/plan_greatsword"
+    },
+    {
+      "predicate": {
+        "forja:plano": 25
+      },
+      "model": "forja:item/plan_spear"
+    },
+    {
+      "predicate": {
+        "forja:plano": 26
+      },
+      "model": "forja:item/plan_uchigatana"
+    }
+  ]
+}

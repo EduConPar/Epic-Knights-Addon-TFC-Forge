@@ -1,0 +1,29 @@
+{
+  "type": "irons_jewelry:ring",
+  "descriptionId": "pattern.irons_jewelry.stalwart_ring",
+  "parts": [
+    {
+      "id": "irons_jewelry:band_stalwart",
+      "materialCost": 6,
+      "drawOrder": 0,
+      "bonuses": []
+    },
+    {
+      "id": "irons_jewelry:gem_round",
+      "materialCost": 1,
+      "drawOrder": 1,
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:on_shield_block_bonus",
+          "cooldown": {
+            "base": 80.0,
+            "scalar": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "unlockedByDefault": false,
+  "qualityMultiplier": 1.0,
+  "forja:generada_por": "tools/joyeria.py"
+}

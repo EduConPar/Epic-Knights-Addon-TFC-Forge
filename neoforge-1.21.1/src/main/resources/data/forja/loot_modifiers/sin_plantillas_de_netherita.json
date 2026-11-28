@@ -1,0 +1,7 @@
+{
+  "type": "forja:quitar_objetos",
+  "conditions": [],
+  "objetos": [
+    "minecraft:netherite_upgrade_smithing_template"
+  ]
+}

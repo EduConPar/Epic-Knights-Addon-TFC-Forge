@@ -1,0 +1,39 @@
+{
+  "type": "irons_jewelry:ring",
+  "descriptionId": "pattern.irons_jewelry.superior_gemset_ring",
+  "parts": [
+    {
+      "id": "irons_jewelry:band_gem_superior",
+      "materialCost": 6,
+      "drawOrder": 0,
+      "bonuses": []
+    },
+    {
+      "id": "irons_jewelry:gem_pointy",
+      "materialCost": 1,
+      "drawOrder": 1,
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:attribute_bonus"
+        }
+      ]
+    },
+    {
+      "id": "irons_jewelry:gems_side",
+      "materialCost": 1,
+      "drawOrder": 2,
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:on_attack_bonus",
+          "cooldown": {
+            "base": 400.0,
+            "scalar": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "unlockedByDefault": false,
+  "qualityMultiplier": 1.0,
+  "forja:generada_por": "tools/joyeria.py"
+}

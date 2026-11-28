@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "forja:item/head/morgenstern_iron"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "forja:metal": 1
+      },
+      "model": "forja:item/morgenstern_head_iron"
+    },
+    {
+      "predicate": {
+        "forja:metal": 2
+      },
+      "model": "forja:item/morgenstern_head_gold"
+    },
+    {
+      "predicate": {
+        "forja:metal": 3
+      },
+      "model": "forja:item/morgenstern_head_diamond"
+    }
+  ]
+}

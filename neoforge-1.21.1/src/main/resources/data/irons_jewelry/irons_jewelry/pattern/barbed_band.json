@@ -1,0 +1,42 @@
+{
+  "type": "irons_jewelry:ring",
+  "descriptionId": "pattern.irons_jewelry.barbed_band",
+  "parts": [
+    {
+      "id": "irons_jewelry:band_barbed",
+      "materialCost": 6,
+      "drawOrder": 0,
+      "bonuses": []
+    },
+    {
+      "id": "irons_jewelry:gem_band_barbed",
+      "materialCost": 1,
+      "drawOrder": 1,
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:on_attack_bonus",
+          "cooldown": {
+            "base": 60.0,
+            "scalar": 0.0
+          },
+          "parameterValue": {
+            "irons_jewelry:action": {
+              "action": {
+                "type": "irons_jewelry:apply_damage",
+                "amount": {
+                  "base": 1.0,
+                  "scalar": 0.5
+                },
+                "damageType": "minecraft:thorns"
+              },
+              "targetSelf": true
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "unlockedByDefault": false,
+  "qualityMultiplier": 1.0,
+  "forja:generada_por": "tools/joyeria.py"
+}

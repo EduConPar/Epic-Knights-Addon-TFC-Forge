@@ -1,0 +1,83 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:cinder_flour"
+  },
+  "transitional_item": {
+    "id": "forja:incomplete_ember"
+  },
+  "loops": 4,
+  "results": [
+    {
+      "id": "forja:forge_ember",
+      "chance": 100.0
+    },
+    {
+      "id": "create:cinder_flour",
+      "chance": 15.0
+    },
+    {
+      "id": "minecraft:quartz",
+      "chance": 10.0
+    },
+    {
+      "id": "minecraft:netherrack",
+      "chance": 5.0
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "forja:incomplete_ember"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 250,
+          "fluid": "minecraft:lava"
+        }
+      ],
+      "results": [
+        {
+          "id": "forja:incomplete_ember"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "forja:incomplete_ember"
+        },
+        {
+          "item": "minecraft:quartz"
+        }
+      ],
+      "results": [
+        {
+          "id": "forja:incomplete_ember"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "forja:incomplete_ember"
+        }
+      ],
+      "results": [
+        {
+          "id": "forja:incomplete_ember"
+        }
+      ]
+    }
+  ]
+}

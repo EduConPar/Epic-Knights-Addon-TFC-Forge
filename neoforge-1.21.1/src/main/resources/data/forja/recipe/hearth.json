@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "bbb",
+    "bFb",
+    "bbb"
+  ],
+  "key": {
+    "b": { "item": "minecraft:brick" },
+    "F": { "item": "minecraft:blast_furnace" }
+  },
+  "result": { "id": "forja:hearth", "count": 1 }
+}

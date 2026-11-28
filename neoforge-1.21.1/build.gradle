@@ -1,0 +1,80 @@
+plugins {
+	id 'net.neoforged.moddev' version "${moddev_version}"
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+neoForge {
+	version = project.neoforge_version
+
+	runs {
+		client {
+			client()
+			gameDirectory = file('run-client')
+			// Guarda en run-client/forja-heads/ las cabezas que genera, para revisarlas sin abrir el juego.
+			systemProperty 'forja.dumpHeads', 'true'
+			// Deja en .mixin.out/ las clases ya transformadas, para comprobar que los mixins entran.
+			systemProperty 'mixin.debug.export', 'true'
+		}
+
+		server {
+			server()
+			gameDirectory = file('run-server')
+			// Sin la ventanita de consola del servidor: se prueba desde la terminal.
+			programArgument '--nogui'
+			// Deja en .mixin.out/ las clases ya transformadas, para comprobar que los mixins entran.
+			systemProperty 'mixin.debug.export', 'true'
+		}
+	}
+
+	mods {
+		forja {
+			sourceSet sourceSets.main
+		}
+	}
+}
+
+dependencies {
+	// Create y JEI, solo para compilar: nunca van dentro del jar y el mod arranca sin ellos.
+	// Hacen falta para lo que no se puede hacer a ciegas —el modelo del blaze negro, las escenas de
+	// ponder y la pestaña de JEI—, y compilar contra ellos hace que una actualización que renombre algo
+	// rompa la compilación en vez de romperse en silencio en el juego. Los jars salen de la carpeta de
+	// mods; ver libs/README.md.
+	compileOnly files(fileTree(dir: 'libs', includes: ['*.jar']))
+
+	// Algunas clases —el calor, las recetas— tocan tipos de Minecraft aunque la lógica sea pura: se
+	// les pasa el mismo classpath con el que compila el mod, como en personajes. No arranca el juego.
+	testImplementation files(provider { sourceSets.main.compileClasspath.files })
+	// Las reglas del yunque —pasos, objetivo, reglas de orden y calidad— son matemáticas puras y se
+	// prueban sin Minecraft delante, igual que en warMod y en mazmorras.
+	testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+	useJUnitPlatform()
+	testLogging { events 'passed', 'skipped', 'failed' }
+}
+
+processResources {
+	inputs.property "version", project.version
+
+	filesMatching("META-INF/neoforge.mods.toml") {
+		expand "version": project.version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}

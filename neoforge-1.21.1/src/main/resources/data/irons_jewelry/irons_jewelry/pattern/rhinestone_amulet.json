@@ -1,0 +1,53 @@
+{
+  "type": "irons_jewelry:necklace",
+  "descriptionId": "pattern.irons_jewelry.rhinestone_amulet",
+  "parts": [
+    {
+      "id": "irons_jewelry:chain_rhinestone",
+      "materialCost": 6,
+      "drawOrder": 0,
+      "bonuses": []
+    },
+    {
+      "id": "irons_jewelry:gem_rhinestone_a",
+      "materialCost": 1,
+      "drawOrder": 1,
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:attribute_bonus"
+        }
+      ]
+    },
+    {
+      "id": "irons_jewelry:gem_rhinestone_b",
+      "materialCost": 1,
+      "drawOrder": 2,
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:on_attack_bonus",
+          "cooldown": {
+            "base": 400.0,
+            "scalar": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "irons_jewelry:gem_rhinestone_c",
+      "materialCost": 1,
+      "drawOrder": 3,
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:on_take_damage_bonus",
+          "cooldown": {
+            "base": 400.0,
+            "scalar": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "unlockedByDefault": false,
+  "qualityMultiplier": 1.0,
+  "forja:generada_por": "tools/joyeria.py"
+}

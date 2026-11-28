@@ -1,0 +1,10 @@
+{
+  "descriptionId": "material.forja.diamond_ingot",
+  "ingredient": {
+    "tag": "forja:ingots/diamond"
+  },
+  "paletteLocation": "irons_jewelry:palettes/diamond",
+  "quality": 1.0,
+  "bonusParameters": {},
+  "forja:generada_por": "tools/joyeria.py"
+}

@@ -1,0 +1,7 @@
+{
+  "allowedMaterials": "#forja:metal_hasta_supremo",
+  "baseTextureLocation": "irons_jewelry:item/base/band_barbed",
+  "descriptionId": "part.irons_jewelry.band_barbed",
+  "paletteKey": "irons_jewelry:palettes/gold",
+  "forja:generada_por": "tools/joyeria.py"
+}

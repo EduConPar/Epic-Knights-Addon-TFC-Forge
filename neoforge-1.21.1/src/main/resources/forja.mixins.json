@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.forja.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DurabilityMixin",
+    "BasinOutputMixin",
+    "BlazeBurnerFuelMixin",
+    "BasinInputMixin",
+    "JewelryAttributesMixin",
+    "JewelryBonusesMixin",
+    "JewelcraftingStationMixin"
+  ],
+  "client": [
+    "client.BlazeBurnerVisualMixin",
+    "client.BlazeBurnerRenderMixin",
+    "client.BlazeBurnerModelMixin",
+    "client.BlazeBurnerParticleMixin",
+    "client.JewelryModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

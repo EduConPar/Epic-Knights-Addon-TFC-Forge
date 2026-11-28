@@ -1,0 +1,29 @@
+{
+  "type": "irons_jewelry:necklace",
+  "descriptionId": "pattern.irons_jewelry.amulet_of_protection",
+  "parts": [
+    {
+      "id": "irons_jewelry:chain_amulet_of_protection",
+      "materialCost": 6,
+      "drawOrder": 0,
+      "bonuses": []
+    },
+    {
+      "id": "irons_jewelry:gem_amulet_of_protection",
+      "materialCost": 1,
+      "drawOrder": 1,
+      "bonuses": [
+        {
+          "bonusType": "irons_jewelry:on_take_damage_bonus",
+          "cooldown": {
+            "base": 200.0,
+            "scalar": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "unlockedByDefault": false,
+  "qualityMultiplier": 1.0,
+  "forja:generada_por": "tools/joyeria.py"
+}

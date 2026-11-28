@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/template_anvil",
+  "textures": {
+    "particle": "forja:block/anvil_body",
+    "body": "forja:block/anvil_body",
+    "top": "forja:block/anvil_top"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "bonusParameters": {
+    "irons_jewelry:action": {
+      "action": {
+        "type": "irons_jewelry:apply_effect",
+        "amplifier": {
+          "base": 0.0,
+          "max": 2.0,
+          "scalar": 0.0
+        },
+        "duration": {
+          "base": 80.0,
+          "scalar": 0.0
+        },
+        "effect": "minecraft:resistance"
+      },
+      "targetSelf": true
+    },
+    "irons_jewelry:attribute": {
+      "amount": 3.0,
+      "attribute": "warmod:dano_joyas",
+      "operation": "add_value"
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:wither"
+    }
+  },
+  "descriptionId": "material.irons_jewelry.garnet",
+  "ingredient": {
+    "tag": "c:gems/garnet"
+  },
+  "paletteLocation": "irons_jewelry:palettes/garnet",
+  "quality": 1.0,
+  "forja:generada_por": "tools/joyeria.py"
+}

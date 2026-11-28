@@ -1,0 +1,38 @@
+{
+  "bonusParameters": {
+    "irons_jewelry:action": {
+      "action": {
+        "type": "irons_jewelry:apply_effect",
+        "amplifier": {
+          "base": 0.0,
+          "max": 2.0,
+          "scalar": 0.0
+        },
+        "duration": {
+          "base": 60.0,
+          "scalar": 0.0
+        },
+        "effect": "minecraft:strength"
+      },
+      "targetSelf": true
+    },
+    "irons_jewelry:attribute": {
+      "amount": 3.0,
+      "attribute": "warmod:dano_joyas",
+      "operation": "add_value"
+    },
+    "irons_jewelry:negative_effect": {
+      "effect": "minecraft:wither"
+    },
+    "irons_jewelry:positive_effect": {
+      "effect": "minecraft:strength"
+    }
+  },
+  "descriptionId": "material.irons_jewelry.netherite",
+  "ingredient": {
+    "tag": "c:ingots/netherite"
+  },
+  "paletteLocation": "irons_jewelry:palettes/netherite",
+  "quality": 1.0,
+  "forja:generada_por": "tools/joyeria.py"
+}

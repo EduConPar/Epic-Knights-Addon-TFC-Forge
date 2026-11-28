@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:compacting",
+  "heat_requirement": "superheated",
+  "ingredients": [
+    {
+      "item": "minecraft:diamond_shovel"
+    },
+    {
+      "tag": "c:ingots/netherite"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:netherite_shovel"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:item/generated",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [ 0, 0, 0 ],
+      "translation": [ 0, 3, 1 ],
+      "scale": [ 0.4, 0.4, 0.4 ]
+    }
+  },
+  "loader": "atlas_api:dynamic_model",
+  "handler": "irons_jewelry:jewelry"
+}

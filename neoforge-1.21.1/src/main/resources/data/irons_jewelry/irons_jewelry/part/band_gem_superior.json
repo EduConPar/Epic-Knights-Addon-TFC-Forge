@@ -1,0 +1,7 @@
+{
+  "allowedMaterials": "#forja:metal_hasta_supremo",
+  "baseTextureLocation": "irons_jewelry:item/base/band_gem_superior",
+  "descriptionId": "part.irons_jewelry.band_gem_superior",
+  "paletteKey": "irons_jewelry:palettes/gold",
+  "forja:generada_por": "tools/joyeria.py"
+}

@@ -1,0 +1,94 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="forja"
+version="${version}"
+displayName="TFC Forge"
+logoFile="forja.png"
+authors="capi"
+description='''
+Forja a martillo, como en TerraFirmaCraft: el lingote se pone al rojo en la fragua y en el yunque se convierte en la cabeza de un arma de Epic Knights o Epic Fight. Lo bien que forjes decide su calidad.
+'''
+
+[[mixins]]
+config="forja.mixins.json"
+
+# Después de NeoForge para que las recetas de vanilla que anula este mod (la de duplicar la plantilla de
+# netherita) le ganen a la copia de los datos de Minecraft que NeoForge carga como un mod más.
+[[dependencies.forja]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.forja]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.forja]]
+modId="create"
+type="optional"
+versionRange="[6.0,)"
+ordering="AFTER"
+side="BOTH"
+
+# Van después de estos mods para poder quitarles recetas: las de mesa de las armas que ahora salen del
+# yunque y las de mesa de herrería que mejoran a netherita. Su datapack tiene que cargarse antes que el
+# nuestro. tools/desactivar_recetas.py avisa si falta alguno.
+[[dependencies.forja]]
+modId="magistuarmory"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.forja]]
+modId="epicfight"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.forja]]
+modId="farmersdelight"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.forja]]
+modId="irons_spellbooks"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.forja]]
+modId="netherite_horse_armor"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+# Sus recetas se anulan desde aquí, así que este mod tiene que cargar antes que el nuestro.
+[[dependencies.forja]]
+modId="adorablehamsterpets"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+# Su joyería se rehace desde aquí (ver tools/joyeria.py): materiales, patrones, la receta de la mesa y los
+# textos del libro. Todo eso necesita que su datapack y sus assets carguen antes que los nuestros.
+[[dependencies.forja]]
+modId="irons_jewelry"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"

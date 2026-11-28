@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "type": "forja:weapon_heads"
+    },
+    {
+      "type": "forja:hot_ingots"
+    },
+    {
+      "type": "forja:plan_sheets"
+    },
+    {
+      "type": "forja:black_blaze"
+    }
+  ]
+}

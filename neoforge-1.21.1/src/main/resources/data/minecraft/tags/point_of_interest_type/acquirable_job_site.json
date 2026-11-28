@@ -1,0 +1,7 @@
+{
+  "values": [],
+  "remove": [
+    "irons_jewelry:jeweler"
+  ],
+  "forja:generada_por": "tools/joyeria.py"
+}

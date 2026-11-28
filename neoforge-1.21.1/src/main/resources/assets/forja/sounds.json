@@ -1,0 +1,17 @@
+{
+  "anvil.hit": {
+    "subtitle": "subtitles.forja.anvil.hit",
+    "sounds": [
+      "forja:anvil/hit1",
+      "forja:anvil/hit2",
+      "forja:anvil/hit3",
+      "forja:anvil/hit4"
+    ]
+  },
+  "hearth.blow": {
+    "subtitle": "subtitles.forja.hearth.blow",
+    "sounds": [
+      "forja:hearth/blow1"
+    ]
+  }
+}
